@@ -21,7 +21,7 @@ I build React Native Android applications, WordPress websites, and web platforms
 - **News Portal** — PHP and MySQL web portal.
 - **College Website Portal** — College information portal.
 - **Coding Community Portal** — Community platform for coding discussions and learning.
-- **Premium PHP E-Commerce** — PHP and MySQL e-commerce project (COMPLETED).
+- **E-Site (Premium PHP E-Commerce)** — PHP and MySQL e-commerce project (COMPLETED). [Live website](https://bloomsradience.wuaze.com/).
 
 ## Professional Experience
 
